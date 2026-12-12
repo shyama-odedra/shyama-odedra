@@ -57,6 +57,7 @@ and make technology accessible, ethical, and efficient.
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
     <img src="https://streak-stats.demolab.com?user=shyama-odedra&theme=midnight-purple&hide_border=true&border_radius=5&timezone=Asia/Kolkata" alt="GitHub Streak Stats" />
   </a>
+  <br/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shyama-odedra&layout=compact&theme=midnight-purple&hide_border=true" alt="Most Used Languages" />
 </div>
 
